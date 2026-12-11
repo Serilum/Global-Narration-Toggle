@@ -1,6 +1,6 @@
 package com.serilum.globalnarrationtoggle.util;
 
-import com.natamus.collective.functions.NumberFunctions;
+import com.serilum.collective.functions.NumberFunctions;
 import com.serilum.globalnarrationtoggle.data.Variables;
 
 import java.io.File;
